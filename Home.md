@@ -1,1 +1,1 @@
-Daily progress is documented in the [Journal](../Journal) section
+Daily progress is documented in the [Journal](./Journal) section
