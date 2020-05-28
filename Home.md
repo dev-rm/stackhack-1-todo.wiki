@@ -1,1 +1,1 @@
-Welcome to the stackhack-1-todo wiki!
+Daily progress is documented in the [Journal](../Journal) section
